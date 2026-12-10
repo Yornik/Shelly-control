@@ -39,7 +39,7 @@ jobs:
       - name: actionlint
         run: docker run --rm -v "$PWD:/repo" -w /repo rhysd/actionlint:1.7.12 -color
       - name: hadolint
-        run: docker run --rm -i hadolint/hadolint:v2.15.1 < Dockerfile
+        run: docker run --rm -i hadolint/hadolint:v2.16.1 < Dockerfile
 
   # Its own job so a red cross names the problem: the relay switches a 1.1 kW
   # boiler, so "Switch.Set and reads, nothing else" is checked here, not
